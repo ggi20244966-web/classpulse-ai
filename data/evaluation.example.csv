@@ -1,0 +1,4 @@
+video,room,video_start,class_start,class_minutes,true_status,true_arrival
+data/videos/session01.mp4,R101,09:59:30,10:00:00,3,ON_TIME,10:00:10
+data/videos/session02.mp4,R101,09:59:30,10:00:00,3,LATE,10:01:00
+data/videos/session03.mp4,R101,09:59:30,10:00:00,3,ABSENT,

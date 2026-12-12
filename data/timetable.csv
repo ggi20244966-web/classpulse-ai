@@ -1,0 +1,5 @@
+room,teacher,subject,weekday,start,end
+R101,Teacher A,Python Programming,Monday,10:00,11:00
+R101,Teacher B,Data Structures,Monday,11:00,12:00
+R101,Teacher A,Demo Class,Saturday,14:00,15:00
+R102,Teacher C,Computer Networks,Tuesday,09:00,10:00

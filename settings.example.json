@@ -1,0 +1,8 @@
+{
+  "model_path": "yolo26n.pt",
+  "confidence": 0.4,
+  "anchor": "foot",
+  "sample_fps": 1.0,
+  "grace_min": 5,
+  "absent_after_min": 15
+}

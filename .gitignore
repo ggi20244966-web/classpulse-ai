@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+*.pt
+settings.json
+data/*.db*
+data/evaluation.csv
+data/videos/*
+!data/videos/.gitkeep
+reports/*.csv
+reports/*.pdf
+reports/evidence/*.jpg
+data/live_test.csv
+*.zip
